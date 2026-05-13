@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
 </head>
@@ -67,6 +68,12 @@
                 </li>
 
                 <li class="nav-item">
+                    <a class="nav-link" href="#blog">
+                        Blog
+                    </a>
+                </li>
+
+                <li class="nav-item">
                     <a class="nav-link" href="#contact">
                         Contact
                     </a>
@@ -108,7 +115,7 @@
 
             <div class="col-md-5 text-center">
 
-                <img src="img/avatar.jpg"
+                <img src="img/img.jpg"
                      class="img-fluid rounded-circle shadow"
                      alt="profile">
 
@@ -176,6 +183,235 @@
 
 </section>
 
+<section id="blog" class="py-5">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Main Content -->
+            <div class="col-lg-8">
+
+                <article class="card mb-4 blog-card">
+
+                    <img src="img/blog-1.jpg"
+                         class="card-img-top"
+                         alt="Building a Portfolio">
+
+                    <div class="card-body p-4">
+
+                        <span class="badge bg-primary">Technology</span>
+
+                        <h3 class="card-title mt-2">
+                            Building a Portfolio
+                        </h3>
+
+                        <p class="card-text text-muted">
+                            <small>By Author • Jan 15, 2026 • 5 min read</small>
+                        </p>
+
+                        <p class="card-text">
+                            A practical walkthrough on structuring a clean portfolio website with responsive sections, reusable cards, and consistent visual hierarchy.
+                        </p>
+
+                        <a href="#" class="btn btn-outline-primary">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="card mb-4 blog-card">
+
+                    <img src="img/blog-2.jpg"
+                         class="card-img-top"
+                         alt="Bootstrap grid tips">
+
+                    <div class="card-body p-4">
+
+                        <span class="badge bg-primary">Design</span>
+
+                        <h3 class="card-title mt-2">
+                            Bootstrap Grid Tips for Faster Layouts
+                        </h3>
+
+                        <p class="card-text text-muted">
+                            <small>By Author • Jan 10, 2026 • 4 min read</small>
+                        </p>
+
+                        <p class="card-text">
+                            Learn how to combine Bootstrap columns, spacing utilities, and cards to build a balanced layout without writing custom layout CSS.
+                        </p>
+
+                        <a href="#" class="btn btn-outline-primary">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <article class="card mb-4 blog-card">
+
+                    <img src="img/blog-3.jpg"
+                         class="card-img-top"
+                         alt="Sidebar layout ideas">
+
+                    <div class="card-body p-4">
+
+                        <span class="badge bg-primary">Workflow</span>
+
+                        <h3 class="card-title mt-2">
+                            Sidebar Layout Ideas That Stay Readable
+                        </h3>
+
+                        <p class="card-text text-muted">
+                            <small>By Author • Jan 05, 2026 • 6 min read</small>
+                        </p>
+
+                        <p class="card-text">
+                            A simple pattern for sticky sidebars, category widgets, and recent content blocks that still feel lightweight on desktop and mobile.
+                        </p>
+
+                        <a href="#" class="btn btn-outline-primary">
+                            Read More
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Sidebar -->
+            <div class="col-lg-4">
+
+                <div class="sticky-top pt-4 blog-sidebar">
+
+                    <div class="card mb-4 sidebar-card">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Search
+                            </h5>
+
+                            <div class="input-group">
+
+                                <input type="text" class="form-control" placeholder="Search...">
+                                <button class="btn btn-primary" type="button">
+                                    Go
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="card mb-4 sidebar-card">
+
+                        <div class="card-header bg-white">
+                            <h5 class="mb-0">Categories</h5>
+                        </div>
+
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Technology
+                                <span class="badge bg-primary rounded-pill">12</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Design
+                                <span class="badge bg-primary rounded-pill">8</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Workflow
+                                <span class="badge bg-primary rounded-pill">5</span>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                    <div class="card mb-4 sidebar-card">
+
+                        <div class="card-header bg-white">
+                            <h5 class="mb-0">Recent Posts</h5>
+                        </div>
+
+                        <div class="card-body">
+
+                            <div class="d-flex mb-3">
+                                <img src="img/recent-1.jpg"
+                                     class="rounded"
+                                     width="60"
+                                     height="60"
+                                     alt="Recent post 1">
+                                <div class="ms-3">
+                                    <h6 class="mb-1">Building a Portfolio</h6>
+                                    <small class="text-muted">Jan 15, 2026</small>
+                                </div>
+                            </div>
+
+                            <div class="d-flex mb-3">
+                                <img src="img/recent-2.jpg"
+                                     class="rounded"
+                                     width="60"
+                                     height="60"
+                                     alt="Recent post 2">
+                                <div class="ms-3">
+                                    <h6 class="mb-1">Bootstrap Grid Tips</h6>
+                                    <small class="text-muted">Jan 10, 2026</small>
+                                </div>
+                            </div>
+
+                            <div class="d-flex">
+                                <img src="img/recent-3.jpg"
+                                     class="rounded"
+                                     width="60"
+                                     height="60"
+                                     alt="Recent post 3">
+                                <div class="ms-3">
+                                    <h6 class="mb-1">Sidebar Layout Ideas</h6>
+                                    <small class="text-muted">Jan 05, 2026</small>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="card mb-4 sidebar-card">
+
+                        <div class="card-header bg-white">
+                            <h5 class="mb-0">Tags</h5>
+                        </div>
+
+                        <div class="card-body">
+
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge bg-secondary">HTML</span>
+                                <span class="badge bg-secondary">CSS</span>
+                                <span class="badge bg-secondary">JavaScript</span>
+                                <span class="badge bg-secondary">Bootstrap</span>
+                                <span class="badge bg-secondary">UI</span>
+                                <span class="badge bg-secondary">Design</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 <section id="projects" class="py-5">
 
     <div class="container">
@@ -186,7 +422,7 @@
 
                 <div class="card h-100 border-0 shadow-sm">
 
-                    <img src="img/project1.jpg"
+                    <img src="img/img.jpg"
                          class="card-img-top"
                          alt="project">
 
